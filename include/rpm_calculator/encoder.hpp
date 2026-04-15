@@ -2,7 +2,7 @@
 #ifndef ENCODER_HPP
 #define ENCODER_HPP
 
-#include <stdint.h>
+#include <atomic>
 
 extern volatile uint32_t tick_count;
 
