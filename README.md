@@ -94,19 +94,7 @@ git clone <repo-url>
 cd <repo-name>
 ```
 
-2. Compile:
 
-```
-make
-```
-
-3. Flash to board:
-
-```
-make flash
-```
-
----
 
 ## Run Instructions
 
@@ -116,6 +104,16 @@ make flash
 4. Observe RPM output via serial/debug
 
 ---
+
+### How to run it 
+## type the given commands
+```
+1. source /opt/ros/jazzy/setup.bash
+2. colcon build
+3. source install/setup.bash
+4. ros2 run rpm_calculator rpm_node
+```
+
 
 ## Design Choices
 
