@@ -4,7 +4,8 @@
 
 #include <atomic>
 
-extern volatile uint32_t tick_count;
+// extern volatile uint32_t tick_count;
+extern std::atomic<uint32_t> tick_count;
 
 void encoder_isr();
 
